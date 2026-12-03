@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMIÈRE — Reveal Your Natural Radiance</title>
+<meta name="description" content="LUMIÈRE is a fictional luxury skincare house combining botanical ingredients, scientific skincare and contemporary luxury. Demonstration website.">
+<meta name="theme-color" content="#F6F1E9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%2340342D'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='%23C9AE88' font-family='serif'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/cormorant-garamond-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="curtain" id="curtain" aria-hidden="true"><span class="curtain__mark">LUMIÈRE</span></div>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top" aria-label="LUMIÈRE home">LUMIÈRE</a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#collection">The Collection</a>
+    <a href="#philosophy">Our Philosophy</a>
+    <a href="#ingredients">Ingredients</a>
+    <a href="#journal">Journal</a>
+  </nav>
+  <div class="nav__actions">
+    <a class="nav__shop" href="#collection">Shop Now</a>
+    <button class="bag-btn" id="bagBtn" aria-label="Open shopping bag, 0 items" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="bag-btn__count" id="bagCount">0</span>
+    </button>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="#collection">The Collection</a>
+    <a href="#philosophy">Our Philosophy</a>
+    <a href="#ingredients">Ingredients</a>
+    <a href="#journal">Journal</a>
+    <a href="#collection" class="mobile-menu__shop">Shop Now</a>
+  </nav>
+  <p class="mobile-menu__note">Reveal Your Natural Radiance.</p>
+</div>
+
+<main id="main">
+  <!-- 02 HERO -->
+  <section class="hero" id="top">
+    <canvas class="hero__canvas" id="heroCanvas" aria-label="Interactive 3D LUMIÈRE serum bottle among glass forms, leaves and stone" role="img"></canvas>
+    <img class="hero__fallback" src="assets/images/p1.jpg" alt="LUMIÈRE serum bottle on travertine" hidden>
+    <div class="hero__veil" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <p class="eyebrow" data-hero-in>The Beauty of Simplicity</p>
+      <h1 class="hero__title" data-split="hero"><span class="line">Beauty,</span><span class="line"><em>In Its Purest</em></span><span class="line">Form.</span></h1>
+      <p class="hero__lead" data-hero-in>Thoughtfully crafted skincare inspired by nature and perfected through science.</p>
+      <div class="hero__cta" data-hero-in>
+        <a class="btn btn--solid" href="#collection">Discover The Collection</a>
+        <a class="btn btn--ghost" href="#philosophy">Explore Our Philosophy</a>
+      </div>
+    </div>
+    <div class="hero__meta" data-hero-in>
+      <span>Reveal Your Natural Radiance.</span>
+      <span class="hero__scroll"><i></i>Scroll</span>
+    </div>
+  </section>
+
+  <!-- 03 COLLECTION -->
+  <section class="collection" id="collection">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">01 — The Collection</p>
+        <h2 class="display" data-split>Four rituals, <em>quietly perfected.</em></h2>
+        <p class="sec-head__text">A considered edit of skincare essentials. Open any product for its details, or add it to your bag.</p>
+      </header>
+      <div class="products" id="products"></div>
+    </div>
+  </section>
+
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path class="wave__path" d="M0 60 C 240 10, 480 110, 720 60 S 1200 10, 1440 60 L1440 120 L0 120 Z" fill="#40342D"/></svg>
+
+  <!-- 04 INGREDIENTS -->
+  <section class="ingredients" id="ingredients">
+    <div class="wrap">
+      <header class="sec-head sec-head--light">
+        <p class="eyebrow">02 — Ingredients</p>
+        <h2 class="display" data-split>Nature, <em>Carefully Considered.</em></h2>
+      </header>
+      <div class="ing">
+        <ul class="ing__list" role="tablist" aria-label="Ingredients">
+          <li><button role="tab" id="tab-0" aria-selected="true" aria-controls="ingPanel" data-ing="0"><span class="ing__n">01</span><span class="ing__name">Vitamin C</span></button></li>
+          <li><button role="tab" id="tab-1" aria-selected="false" aria-controls="ingPanel" data-ing="1" tabindex="-1"><span class="ing__n">02</span><span class="ing__name">Hyaluronic Acid</span></button></li>
+          <li><button role="tab" id="tab-2" aria-selected="false" aria-controls="ingPanel" data-ing="2" tabindex="-1"><span class="ing__n">03</span><span class="ing__name">Botanical Extracts</span></button></li>
+          <li><button role="tab" id="tab-3" aria-selected="false" aria-controls="ingPanel" data-ing="3" tabindex="-1"><span class="ing__n">04</span><span class="ing__name">Peptides</span></button></li>
+        </ul>
+        <div class="ing__stage" id="ingPanel" role="tabpanel" aria-labelledby="tab-0">
+          <div class="ing__images">
+            <img src="assets/images/i1.jpg" alt="Macro of a halved citrus fruit with glistening juice" class="is-on" width="900" height="1125">
+            <img src="assets/images/i2.jpg" alt="Clear hydrating gel droplets over a glass-like ripple" width="900" height="1125">
+            <img src="assets/images/i3.jpg" alt="Dew-covered botanical leaves and dried flowers on stone" width="900" height="1125">
+            <img src="assets/images/i4.jpg" alt="Silky pearlescent cream swirl with tiny pearls" width="900" height="1125">
+          </div>
+          <div class="ing__caption">
+            <p class="ing__label" id="ingLabel">Brightening Complexion Care</p>
+            <h3 class="ing__title" id="ingTitle">Vitamin C</h3>
+            <p class="ing__text" id="ingText"></p>
+            <p class="ing__tags" id="ingTags"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 PRODUCT LAB -->
+  <section class="lab" id="lab">
+    <div class="wrap lab__grid">
+      <div class="lab__copy">
+        <p class="eyebrow">03 — The Product Lab</p>
+        <h2 class="display" data-split>The Glow Serum, <em>in your hands.</em></h2>
+        <p class="lab__text">Turn it, tilt it, look closer. Drag the bottle to rotate it, or choose a view below.</p>
+        <div class="lab__views" role="group" aria-label="Product views">
+          <button class="chip is-on" data-view="front" aria-pressed="true">Front</button>
+          <button class="chip" data-view="cap" aria-pressed="false">Cap</button>
+          <button class="chip" data-view="glass" aria-pressed="false">Glass</button>
+          <button class="chip" data-view="liquid" aria-pressed="false">Formula</button>
+          <button class="chip" data-view="base" aria-pressed="false">Base</button>
+        </div>
+        <div class="lab__detail" aria-live="polite">
+          <h3 id="labDetailTitle">Front</h3>
+          <p id="labDetailText"></p>
+        </div>
+        <div class="lab__ctrl">
+          <button class="chip chip--line" id="labSpin" aria-pressed="true">Auto-rotate: on</button>
+          <button class="chip chip--line" id="labReset">Reset view</button>
+        </div>
+      </div>
+      <div class="lab__stage">
+        <canvas id="labCanvas" aria-label="Interactive 3D serum bottle. Drag to rotate." role="img" tabindex="0"></canvas>
+        <img class="lab__fallback" src="assets/images/p1.jpg" alt="LUMIÈRE serum bottle" hidden>
+        <p class="lab__hint">Drag to rotate · Arrow keys also turn the bottle</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 PHILOSOPHY -->
+  <section class="philo" id="philosophy">
+    <div class="philo__band">
+      <div class="philo__img" data-parallax><img src="assets/images/ph.jpg" alt="Sage leaves and smooth river stones in soft light" width="1400" height="600"></div>
+      <h2 class="philo__title" data-split>Less, <em>But Better.</em></h2>
+    </div>
+    <div class="wrap philo__grid">
+      <div class="philo__a">
+        <p class="eyebrow">04 — Our Philosophy</p>
+        <p class="philo__lede" data-reveal>We make fewer things, and we make them with more care.</p>
+      </div>
+      <div class="philo__b">
+        <p data-reveal>Every LUMIÈRE formula begins with a short list of ingredients chosen for a clear purpose, then refined until nothing is left that does not belong.</p>
+        <p data-reveal>Botanical extracts and carefully studied actives sit side by side, in glass and metal that are made to be kept, refilled and enjoyed.</p>
+      </div>
+      <figure class="philo__fig mask-img" data-mask><img src="assets/images/c3.jpg" alt="Pressed olive leaves and blossoms on a porcelain plate with a glass dropper" loading="lazy" width="900" height="900"></figure>
+      <ul class="philo__list" data-reveal>
+        <li><b>01</b> Considered formulas</li>
+        <li><b>02</b> Botanical origins</li>
+        <li><b>03</b> Packaging made to last</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 07 RITUAL -->
+  <section class="ritual" id="ritual">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="eyebrow">05 — Skincare Ritual</p>
+        <h2 class="display" data-split>Three steps. <em>One quiet moment.</em></h2>
+      </header>
+      <div class="ritual__grid">
+        <ol class="ritual__steps" id="ritualSteps">
+          <li class="is-on" data-step="0">
+            <button aria-expanded="true"><span class="ritual__n">01</span><span class="ritual__h">Cleanse</span></button>
+            <p>A gentle beginning to your daily ritual.</p>
+            <a class="link" href="#" data-open-product="botanical-reset">Botanical Reset →</a>
+          </li>
+          <li data-step="1">
+            <button aria-expanded="false"><span class="ritual__n">02</span><span class="ritual__h">Hydrate</span></button>
+            <p>Restore the feeling of softness and comfort.</p>
+            <a class="link" href="#" data-open-product="pure-hydration">Pure Hydration →</a>
+          </li>
+          <li data-step="2">
+            <button aria-expanded="false"><span class="ritual__n">03</span><span class="ritual__h">Illuminate</span></button>
+            <p>Finish with a radiant skincare ritual.</p>
+            <a class="link" href="#" data-open-product="glow-serum">Lumière Glow Serum →</a>
+          </li>
+          <span class="ritual__line" aria-hidden="true"><i id="ritualFill"></i></span>
+        </ol>
+        <div class="ritual__visual" aria-live="polite">
+          <img src="assets/images/r1.jpg" alt="Hands cleansing the face with a creamy foam" class="is-on" width="900" height="1125">
+          <img src="assets/images/r2.jpg" alt="Hands patting hydrating cream onto the cheek" width="900" height="1125">
+          <img src="assets/images/r3.jpg" alt="Luminous skin with a soft golden highlight" width="900" height="1125">
+          <button class="ritual__add" id="ritualAdd">Add to Bag</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 CAMPAIGN -->
+  <section class="campaign" id="journal">
+    <div class="wrap">
+      <p class="eyebrow">06 — Journal · The Campaign</p>
+      <h2 class="campaign__title" data-split>An Everyday Ritual. <em>An Extraordinary Feeling.</em></h2>
+      <div class="campaign__grid">
+        <figure class="mask-img c-a" data-mask><img src="assets/images/c1.jpg" alt="Editorial portrait with a eucalyptus branch casting soft shadows" loading="lazy" width="900" height="1200"><figcaption>Chapter I — Light</figcaption></figure>
+        <figure class="mask-img c-b" data-mask><img src="assets/images/c2.jpg" alt="Macro of cream and serum texture on stone" loading="lazy" width="900" height="1125"><figcaption>Chapter II — Texture</figcaption></figure>
+        <blockquote class="c-q" data-reveal>“Skin, finally, left to speak for itself.”<cite>From the LUMIÈRE editorial</cite></blockquote>
+        <figure class="mask-img c-c" data-mask><img src="assets/images/p4.jpg" alt="Night Ritual jar on dark walnut with a silk ribbon" loading="lazy" width="900" height="1125"><figcaption>Chapter III — Evening</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <p class="eyebrow">07 — Voices</p>
+      <div class="slider" id="slider" aria-roledescription="carousel" aria-label="Customer reviews">
+        <div class="slider__track" id="sliderTrack">
+          <figure class="slide is-on" role="group" aria-roledescription="slide" aria-label="1 of 3">
+            <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+            <blockquote>“My routine went from eight steps to three, and my skin has never felt calmer. It feels like a quiet luxury every morning.”</blockquote>
+            <figcaption>Amelia R. <span>Fictional customer</span></figcaption>
+          </figure>
+          <figure class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+            <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+            <blockquote>“The textures are beautiful. The cream melts in, the serum smells of fresh citrus, and the jar looks lovely on my shelf.”</blockquote>
+            <figcaption>Noor H. <span>Fictional customer</span></figcaption>
+          </figure>
+          <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+            <div class="stars" role="img" aria-label="5 out of 5 stars"></div>
+            <blockquote>“Simple, thoughtful and well made. The ritual feels like a small pause in a busy day, and I look forward to it.”</blockquote>
+            <figcaption>Claire D. <span>Fictional customer</span></figcaption>
+          </figure>
+        </div>
+        <div class="slider__ctrl">
+          <button id="prevSlide" aria-label="Previous review">←</button>
+          <div class="slider__dots" id="dots"></div>
+          <button id="nextSlide" aria-label="Next review">→</button>
+        </div>
+      </div>
+      <p class="fine">Testimonials are fictional demonstration content written for this concept website.</p>
+    </div>
+  </section>
+
+  <!-- 10 NEWSLETTER -->
+  <section class="news" id="newsletter">
+    <div class="wrap news__in">
+      <p class="eyebrow">08 — The Letter</p>
+      <h2 class="display" data-split>A Little Beauty, <em>In Your Inbox.</em></h2>
+      <form class="news__form" id="newsForm" novalidate>
+        <label for="email" class="sr">Email address</label>
+        <input id="email" name="email" type="email" placeholder="Your email address" autocomplete="email" aria-describedby="newsMsg" required>
+        <button type="submit" class="btn btn--solid">Subscribe</button>
+      </form>
+      <p class="news__msg" id="newsMsg" role="status" aria-live="polite">Seasonal notes on ritual, ingredients and new releases.</p>
+      <p class="fine">Demonstration form: nothing is sent or stored.</p>
+    </div>
+  </section>
+</main>
+
+<!-- 11 FOOTER -->
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <p class="foot__mark">LUMIÈRE</p>
+      <p>Reveal Your Natural Radiance.</p>
+      <p class="foot__small">A fictional luxury skincare house. This is a concept website; nothing here is for sale.</p>
+    </div>
+    <nav aria-label="Shop"><h4>Shop</h4><a href="#collection">The Collection</a><a href="#lab">Product Lab</a><a href="#ritual">The Ritual</a></nav>
+    <nav aria-label="Discover"><h4>Discover</h4><a href="#philosophy">About</a><a href="#ingredients">Ingredients</a><a href="#journal">Journal</a><a href="#" data-info="contact">Contact</a></nav>
+    <nav aria-label="Follow"><h4>Social</h4><a href="#" data-info="social">Instagram</a><a href="#" data-info="social">Pinterest</a><a href="#" data-info="social">YouTube</a></nav>
+    <nav aria-label="Policies"><h4>Care</h4><a href="#" data-info="shipping">Shipping &amp; Returns</a><a href="#" data-info="privacy">Privacy</a><a href="#" data-info="terms">Terms</a></nav>
+  </div>
+  <div class="wrap foot__base"><span>© 2026 LUMIÈRE. A fictional brand for demonstration.</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<!-- BAG DRAWER -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <header><h2 id="drawerTitle">Your Bag</h2><button id="drawerClose" aria-label="Close bag">✕</button></header>
+  <ul class="drawer__items" id="drawerItems"></ul>
+  <div class="drawer__empty" id="drawerEmpty">Your bag is empty.<a href="#collection" id="drawerShop">Explore the collection</a></div>
+  <footer>
+    <p class="drawer__total"><span>Subtotal</span><b id="drawerTotal">$0</b></p>
+    <button class="btn btn--solid btn--full" id="checkout">Checkout</button>
+    <p class="fine" id="checkoutMsg" role="status">Demonstration only: no payment is taken.</p>
+  </footer>
+</aside>
+
+<!-- PRODUCT MODAL -->
+<dialog class="modal" id="modal" aria-labelledby="mTitle">
+  <button class="modal__close" id="mClose" aria-label="Close product details">✕</button>
+  <div class="modal__img"><img id="mImg" alt="" width="900" height="1125"></div>
+  <div class="modal__body">
+    <p class="eyebrow" id="mSub"></p>
+    <h3 id="mTitle"></h3>
+    <p class="modal__desc" id="mDesc"></p>
+    <dl class="modal__dl" id="mDl"></dl>
+    <div class="modal__buy"><b id="mPrice"></b><button class="btn btn--solid" id="mAdd">Add to Bag</button></div>
+  </div>
+</dialog>
+
+<!-- INFO DIALOG -->
+<dialog class="modal modal--info" id="info" aria-labelledby="iTitle">
+  <button class="modal__close" id="iClose" aria-label="Close">✕</button>
+  <div class="modal__body"><h3 id="iTitle"></h3><p id="iText"></p></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
