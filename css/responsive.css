@@ -20,8 +20,7 @@
   .hero__meta span:first-child{display:none}
   .products{display:flex;flex-direction:column;gap:56px}
   .pcard,.pcard:nth-child(n){margin-top:0}
-  .pcard:nth-child(even){width:88%;align-self:flex-end}
-  .pcard:nth-child(odd){width:92%}
+  .pcard,.pcard:nth-child(n){width:100%;align-self:stretch}
   .pcard:nth-child(4) .pcard__media{border-radius:0 0 999px 999px/0 0 200px 200px}
   .pcard__quick{opacity:1;transform:translate(-50%,0);display:none}
   .ing{grid-template-columns:1fr}
@@ -35,6 +34,8 @@
   .philo__fig{width:80%}
   .ritual__grid{grid-template-columns:1fr}
   .ritual__visual{order:-1;border-radius:999px 999px 20px 20px/220px 220px 20px 20px;max-width:440px;width:100%;margin:0 auto}
+  .campaign__head{grid-template-columns:1fr}
+  .campaign__note{justify-self:start;padding-bottom:0}
   .campaign__grid{display:flex;flex-direction:column;gap:26px}
   .c-a{width:86%}.c-b{width:66%;align-self:flex-end;margin-top:0}.c-c{width:78%;margin-top:0}
   .modal[open]{grid-template-columns:1fr}

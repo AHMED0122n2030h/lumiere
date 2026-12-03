@@ -1,6 +1,9 @@
 import { PRODUCTS, INGREDIENTS, LAB_VIEWS } from './products.js';
 import { cart } from './cart.js';
-import { initHero, initLab } from './product3d.js';
+let _p3d = null;
+const p3d = () => _p3d || (_p3d = import('./product3d.js').catch(e => { console.warn('3D module unavailable', e); return null; }));
+const initHero = async c => { const m = await p3d(); return m ? m.initHero(c) : null; };
+const initLab = async c => { const m = await p3d(); return m ? m.initLab(c) : null; };
 import { prepare, runEntrance, initScroll, bagFeedback, ritualFill, isReduced } from './animations.js';
 
 const $ = (s, r = document) => r.querySelector(s);
